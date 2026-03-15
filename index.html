@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COPD Predictor</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to the COPD Predictor</h1>
+        <p>Your personalized tool to predict Chronic Obstructive Pulmonary Disease (COPD).</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="{% url 'login' %}">login</a></li>
+            <li><a href="{% url 'predict' %}">predict</a></li>
+        </ul>
+    </nav>
+
+    <footer>
+        <p>&copy; 2024 COPD Prediction System. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
